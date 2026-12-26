@@ -1,0 +1,6 @@
+data/
+processed.zip
+__pycache__/
+.venv/
+venv/
+app/app_backup.py
