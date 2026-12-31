@@ -1,8 +1,33 @@
+# Datasets & archives
 data/
 processed.zip
-__pycache__/
-.venv/
-venv/
+kaggle.zip
+
+# Backup / scratch scripts
 app/app_backup.py
 
-kaggle.zip
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.ipynb_checkpoints/
