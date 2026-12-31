@@ -19,6 +19,12 @@ The project has two approaches:
 - Face count, per-face confidence and processing time
 - Download the annotated result
 
+## Output
+
+Dashboard using the YOLO model on a crowd photo: 22 faces detected (20 Mask, 1 No mask, 1 Incorrect).
+
+![Dashboard output](reports/figures/dashboard_output.png)
+
 ## Setup
 
 Developed on Windows with Python 3.13. Run all commands from the project folder.
